@@ -3,7 +3,7 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 
 * use permission: `WarpSystem.Use.<feature>`
 * modify permission: `WarpSystem.Modify.<feature>`
-* special permission: `WarpSystem.<feature>.<extra>`
+* special permission (marked with `*` or `**`): `WarpSystem.<feature>.<extra>`
 ***
 # All features
 Every entry can be inserted in both permission (e.g. `WarpSystem.Use.WarpGUI`):
