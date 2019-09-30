@@ -1,18 +1,42 @@
+# Syntax
 Every feature has its own _use_ and _modify_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
 * Use-permission: `WarpSystem.Use.<feature>`
 * Modify-permission: `WarpSystem.Modify.<feature>`
 ***
-Here's a list with all available features, which can be insert in both permission (e.g. `WarpSystem.Use.WarpGUI`):
-* WarpGUI
+# All features
+Every entry can be inserted in both permission (e.g. `WarpSystem.Use.WarpGUI`):
+* WarpGUI**
 * WarpSigns
 * NativePortals
 * Portals (Effect portals)
 * Shortcuts (Only modify permission)
-* TempWarps (needs additional permission `WarpSystem.TempWarps.<Max amount>`)
-* SimpleWarps
+* TempWarps*
+* SimpleWarps**
 * GlobalWarps
 * TeleportCommand (use only `WarpSystem.Use.TeleportCommand.<SubCommand>`)
-  * Tp
+  * Tp (will be used for TpHere access too)
+  * TpAll
+  * TpToggle
+  * Tpa
+  * TpaHere
+  * TpaToggle
+* RandomTeleports*
+* Notify (Update notifier)
+
+#### \* Needs additional permissions (see below)
+#### \*\* Provides optional additional permissions (see below)
+***
+## Needed permission
+* TempWarps
+  * Max amount: `WarpSystem.TempWarps.n` (n is **any** natural number)
 * RandomTeleports
-* Update notifier
+  * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
+  * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
+***
+## Optional permissions
+* WarpGUI
+  * Let other players open the GUI: `WarpSystem.WarpGUI.Other`
+* SimpleWarps
+  * Teleport other: `WarpSystem.SimpleWarp.DirectTeleport`
+  * Standard permission: `WarpSystem.Warps.<warp name>` (disabled by default, can be enabled in Config.yml)
