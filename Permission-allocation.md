@@ -1,8 +1,9 @@
 # Syntax
 Every feature has its own _use_ and _modify_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
-* Use-permission: `WarpSystem.Use.<feature>`
-* Modify-permission: `WarpSystem.Modify.<feature>`
+* use permission: `WarpSystem.Use.<feature>`
+* modify permission: `WarpSystem.Modify.<feature>`
+* special permission: `WarpSystem.<feature>.<extra>`
 ***
 # All features
 Every entry can be inserted in both permission (e.g. `WarpSystem.Use.WarpGUI`):
