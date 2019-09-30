@@ -15,18 +15,19 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 * `TempWarps`*
 * `SimpleWarps`**
 * `GlobalWarps`
-* `TeleportCommand` (use permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
-  * `Tp` (will be used for TpHere access too)
-  * `TpAll`
-  * `TpToggle`
-  * `Tpa`
-  * `TpaHere`
-  * `TpaToggle`
+* `TeleportCommand`*** (use permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
+  * `Tp`*** (will be used for TpHere access too)
+  * `TpAll`***
+  * `TpToggle`***
+  * `Tpa`***
+  * `TpaHere`***
+  * `TpaToggle`***
 * `RandomTeleports`*
 * `Notify` (Update notifier)
 
-#### \* Needs additional permissions (see below)
-#### \*\* Provides optional additional permissions (see below)
+**\* Needs additional permissions (see below)**  
+**\*\* Provides optional additional permissions (see below)**  
+**\*\*\* If you've installed the WarpSystem.jar on your BungeeCord too, then you have to allocate "_this_" permission *on your BungeeCord***  
 ***
 ## Needed permission
 * TempWarps
