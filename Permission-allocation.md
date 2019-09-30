@@ -5,7 +5,7 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 * modify permission: `WarpSystem.Modify.<feature>`
 ***
 # All features
-**Every entry** can be inserted in both permission (e.g. `WarpSystem.Use.WarpGUI` and `WarpSystem.Modify.WarpGUI`):
+**Every entry** can be inserted in both permission types (e.g. `WarpSystem.Use.WarpGUI` and `WarpSystem.Modify.WarpGUI`):
 * `WarpGUI`**
 * `WarpSigns`
 * `NativePortals`
