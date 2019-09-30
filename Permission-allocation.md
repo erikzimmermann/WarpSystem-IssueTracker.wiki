@@ -1,4 +1,3 @@
-# Permission allocation
 Every feature has its own _use_ and _modify_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
 * Use-permission: `WarpSystem.Use.<feature>`
