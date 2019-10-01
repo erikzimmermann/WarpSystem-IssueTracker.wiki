@@ -6,7 +6,7 @@
 * Destination types
   * [SimpleWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps)
   * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-BungeeCord))
-  * Server
+  * [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Server-(require-BungeeCord))
 * WarpGUI
 * NativePortals
 * Portals (EffectPortals)
