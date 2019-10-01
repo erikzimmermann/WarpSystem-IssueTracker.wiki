@@ -5,7 +5,7 @@
 ## Usage
 * Destination types
   * [SimpleWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps)
-  * GlobalWarps
+  * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-BungeeCord))
   * Server
 * WarpGUI
 * NativePortals
