@@ -4,7 +4,7 @@
 ***
 ## Usage
 * Destination types
-  * SimpleWarps
+  * [SimpleWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps)
   * GlobalWarps
   * Server
 * WarpGUI
