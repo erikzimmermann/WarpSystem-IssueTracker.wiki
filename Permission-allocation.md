@@ -18,6 +18,7 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
   * `Tp`*** (will be used for TpHere access too)
   * `TpAll`***
   * `TpToggle`***
+  * `Back`
   * `Tpa`***
   * `TpaHere`***
   * `TpaToggle`***
