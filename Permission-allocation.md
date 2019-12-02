@@ -29,7 +29,7 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 **\*\* Provides optional additional permissions (see below)**  
 **\*\*\* If you've installed the WarpSystem.jar on your BungeeCord too, then you have to allocate "_this_" permission *on your BungeeCord***  
 ***
-## Needed permission
+## Additional needed permission
 * TempWarps
   * Max amount: `WarpSystem.TempWarps.n` (n is **any** natural number)
 * RandomTeleports
