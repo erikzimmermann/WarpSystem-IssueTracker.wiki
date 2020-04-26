@@ -11,4 +11,4 @@ Modify - **/portals:** Edit the entire WarpGUI
 Use - Use portals in general
 
 # Preview
-![WarpGUI - Preview](https://i.imgur.com/ucf5803.gif)
+![Portals - Preview](https://i.imgur.com/ucf5803.gif)
