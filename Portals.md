@@ -9,3 +9,6 @@ Portals can be used to skip distances on your lobby or to connect [local](https:
   
 Modify - **/portals:** Edit the entire WarpGUI  
 Use - Use portals in general
+
+# Preview
+![WarpGUI - Preview](https://i.imgur.com/ucf5803.gif)
