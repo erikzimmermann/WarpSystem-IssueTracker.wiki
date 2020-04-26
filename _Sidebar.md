@@ -13,6 +13,6 @@
   * [WarpSigns](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpSigns)
   * [Shortcuts](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Shortcuts)
 * Other features
-  * PlayerWarps
-  * TeleportCommands
-  * RandomTeleports
+  * [PlayerWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/PlayerWarps)
+  * [Teleport commands](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/TeleportCommands)
+  * [Random teleports](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Random-teleports)
