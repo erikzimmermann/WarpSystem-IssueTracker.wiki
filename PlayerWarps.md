@@ -6,3 +6,6 @@ PlayerWarps are the modern homes which can be accessed over your entire BungeeCo
   
 Modify - **/playerwarps:** Edit and delete foreign PlayerWarps  
 Use - **/playerwarps:** Use playerwarps in general  
+
+# Preview
+![PlayerWarps - Preview](https://i.imgur.com/wFnF7Xy.gif)
