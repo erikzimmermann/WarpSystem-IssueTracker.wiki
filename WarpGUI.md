@@ -9,3 +9,6 @@ The WarpGUI provides a 100% customizable inventory panel, where you can add icon
   
 Modify - **/warps (editmode):** Edit the entire WarpGUI  
 Use - **/warps:** Open up and use the WarpGUI
+
+# Preview
+![WarpGUI - Preview](https://i.imgur.com/TXuZ9v1.gif)
