@@ -10,8 +10,8 @@
 * Linkable features
   * [WarpGUI](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpGUI)
   * [Portals](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Portals)
-  * WarpSigns
-  * Shortcuts
+  * [WarpSigns](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpSigns)
+  * [Shortcuts](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Shortcuts)
 * Other features
   * PlayerWarps
   * TeleportCommands
