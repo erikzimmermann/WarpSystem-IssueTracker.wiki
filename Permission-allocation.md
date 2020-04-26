@@ -8,10 +8,9 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 **Every entry** can be inserted in both permission types (e.g. `WarpSystem.Use.WarpGUI` and `WarpSystem.Modify.WarpGUI`):
 * `WarpGUI`**
 * `WarpSigns`
-* `NativePortals`
-* `Portals` (Effect portals)
-* `Shortcuts` (Only modify permission)
-* `TempWarps`*
+* `Portals`
+* `Shortcuts`
+* `PlayerWarps`*
 * `SimpleWarps`**
 * `GlobalWarps`
 * `TeleportCommand`*** (use permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
@@ -30,8 +29,8 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 **\*\*\* If you've installed the WarpSystem.jar on your BungeeCord too, then you have to allocate "_this_" permission *on your BungeeCord***  
 ***
 ## Additional needed permission
-* TempWarps
-  * Max amount: `WarpSystem.TempWarps.n` (n is **any** natural number)
+* PlayerWarps
+  * Max amount: `WarpSystem.PlayerWarps.n` (n is **any** natural number)
 * RandomTeleports
   * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
   * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
