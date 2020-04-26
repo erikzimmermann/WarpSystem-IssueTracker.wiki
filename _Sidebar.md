@@ -8,7 +8,7 @@
   * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-BungeeCord))
   * [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Server-(require-BungeeCord))
 * Linkable features
-  * WarpGUI
+  * [WarpGUI](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpGUI)
   * Portals
   * WarpSigns
   * Shortcuts
