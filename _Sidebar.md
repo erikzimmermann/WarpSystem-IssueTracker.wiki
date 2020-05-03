@@ -12,7 +12,7 @@
   * [Portals](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Portals)
   * [WarpSigns](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpSigns)
   * [Shortcuts](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Shortcuts)
-* Other features
+* Additional features
   * [PlayerWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/PlayerWarps)
   * [Teleport commands](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/TeleportCommands)
   * [Spawn](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Spawn)
