@@ -5,6 +5,9 @@ Every spawn can be used for **every join** or only the **very first join** of a 
 ### Every join/First join
 A _join_ is **not** a proxy join. It will be triggered by joining a Spigot server.
 
+### PlaceholderAPI support
+Each broadcast message supports placerholder.
+
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
