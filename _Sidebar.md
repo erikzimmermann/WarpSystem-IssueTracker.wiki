@@ -15,4 +15,5 @@
 * Other features
   * [PlayerWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/PlayerWarps)
   * [Teleport commands](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/TeleportCommands)
+  * [Spawn](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Spawn)
   * [Random teleports](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Random-teleports)
