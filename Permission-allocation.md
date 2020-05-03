@@ -10,6 +10,7 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
 * `WarpSigns`
 * `Portals`
 * `Shortcuts`
+* `Spawn`
 * `PlayerWarps`*
 * `SimpleWarps`**
 * `GlobalWarps`
