@@ -40,3 +40,5 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * Let you open the GUI for other players: `WarpSystem.WarpGUI.Other`
 * SimpleWarps [(Standard permissions)](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps#standard-permissions)
   * Teleport other: `WarpSystem.SimpleWarp.DirectTeleport`
+* GlobalWarps
+  * Teleport other: `WarpSystem.GlobalWarp.DirectTeleport`
