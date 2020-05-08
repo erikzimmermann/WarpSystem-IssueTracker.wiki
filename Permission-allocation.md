@@ -18,7 +18,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * `Tp` (will be used for **TpHere** access too)
   * `TpAll`
   * `TpToggle`
-  * `Back`
+  * `Back`**
   * `Tpa`
   * `TpaHere`
   * `TpaToggle`
@@ -42,3 +42,5 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * Teleport other: `WarpSystem.SimpleWarp.DirectTeleport`
 * GlobalWarps
   * Teleport other: `WarpSystem.GlobalWarp.DirectTeleport`
+* Back
+  * Recognize deaths: `WarpSystem.Use.TeleportCommand.Back.Deaths`
