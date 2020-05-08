@@ -13,7 +13,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * `Spawn`
 * `PlayerWarps`*
 * `SimpleWarps`**
-* `GlobalWarps`
+* `GlobalWarps`**
 * `TeleportCommand` (_**Use**_ permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
   * `Tp` (will be used for TpHere access too)
   * `TpAll`
