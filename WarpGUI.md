@@ -7,8 +7,8 @@ The WarpGUI provides a 100% customizable inventory panel, where you can add icon
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/warps (editmode):** Edit the entire WarpGUI  
-Use - **/warps:** Open up and use the WarpGUI
+_Modify_ - **/warps (editmode):** Edit the entire WarpGUI  
+_Use_ - **/warps:** Open up and use the WarpGUI
 
 # Preview
 ![WarpGUI - Preview](https://i.imgur.com/TXuZ9v1.gif)
