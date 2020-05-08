@@ -8,11 +8,11 @@ They're quite easy to use, just take a look at the commands below.
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/setwarp:** Create or overwrite existing SimpleWarps  
-Modify - **/delwarp:** Delete existing SimpleWarps  
-Modify - **/editwarp:** Edit permission or costs of a SimpleWarp  
+_Modify_ - **/setwarp:** Create or overwrite existing SimpleWarps  
+_Modify_ - **/delwarp:** Delete existing SimpleWarps  
+_Modify_ - **/editwarp:** Edit permission or costs of a SimpleWarp  
   
-Use - **/warp:** Warp to a specific SimpleWarp
+_Use_ - **/warp:** Warp to a specific SimpleWarp
 
 # Standard permissions
 ###### Names containing spaces (" ") will be modified with underlines ("_"). So the permission of the warp "test test" will be "Test_test".
