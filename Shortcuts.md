@@ -7,5 +7,5 @@ Shortcuts are the best way to shorten commands on your server for every plugin! 
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/shortcuts:** Create, edit and delete shortcuts  
-Use - Use Shortcuts in general
+_Modify_ - **/shortcuts:** Create, edit and delete shortcuts  
+_Use_ - Use Shortcuts in general
