@@ -41,4 +41,4 @@ Every feature has its own _use_ and _modify_ permission to provide **100% custom
   * Let you open the GUI for other players: `WarpSystem.WarpGUI.Other`
 * SimpleWarps
   * Teleport other: `WarpSystem.SimpleWarp.DirectTeleport`
-  * Standard permission: `WarpSystem.Warps.<warp name>` (disabled by default, can be enabled in Config.yml)
+###### Read about standard permissions »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps#standard-permissions)«
