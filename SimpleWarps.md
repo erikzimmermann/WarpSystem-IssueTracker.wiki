@@ -13,3 +13,6 @@ Modify - **/delwarp:** Delete existing SimpleWarps
 Modify - **/editwarp:** Edit permission or costs of a SimpleWarp  
   
 Use - **/warp:** Warp to a specific SimpleWarp
+
+# Standard permissions
+  * Standard permission: `WarpSystem.Warps.<warp name>` (disabled by default, can be enabled in Config.yml)
