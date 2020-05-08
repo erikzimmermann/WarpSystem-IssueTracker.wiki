@@ -4,8 +4,8 @@ PlayerWarps are the modern homes which can be accessed over your entire BungeeCo
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/playerwarps:** Edit and delete foreign PlayerWarps  
-Use - **/playerwarps:** Use playerwarps in general  
+_Modify_ - **/playerwarps:** Edit and delete foreign PlayerWarps  
+_Use_ - **/playerwarps:** Use playerwarps in general  
 
 # Preview
 ![PlayerWarps - Preview](https://i.imgur.com/wFnF7Xy.gif)
