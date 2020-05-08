@@ -14,27 +14,26 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * `PlayerWarps`*
 * `SimpleWarps`**
 * `GlobalWarps`
-* `TeleportCommand`*** (use permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
-  * `Tp`*** (will be used for TpHere access too)
-  * `TpAll`***
-  * `TpToggle`***
+* `TeleportCommand` (_**Use**_ permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
+  * `Tp` (will be used for TpHere access too)
+  * `TpAll`
+  * `TpToggle`
   * `Back`
-  * `Tpa`***
-  * `TpaHere`***
-  * `TpaToggle`***
+  * `Tpa`
+  * `TpaHere`
+  * `TpaToggle`
 * `RandomTeleports`*
 * `Notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
 **\*\* Provides optional additional permissions (see below)**  
-**\*\*\* If you've installed the WarpSystem.jar on your BungeeCord too, then you have to allocate "_this_" permission *on your BungeeCord***  
 ***
 ## Additional needed permission
 * PlayerWarps
   * Max amount: `WarpSystem.PlayerWarps.n` (n is **any** natural number)
 * RandomTeleports
-  * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
   * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
+  * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
 ***
 ## Optional permissions
 * WarpGUI
