@@ -1,7 +1,7 @@
 # Support
 Please go through my pages on the right sidebar **before contacting** me with simple requests.
 ***
-If you **have not** found anything helpful, then please find me at these places:  
+If you **have not** found anything helpful, then please let me know:  
 * **Spigot-Forum** - [Start a conversation​](https://www.spigotmc.org/conversations/add?to=CodingAir&title=WarpSystem-Bug)  
 * **Spigot-Forum** - [Discussion](https://www.spigotmc.org/threads/warps-portals-and-warpsigns-warp-system-only-gui.182037/page-9999)​  
 * **GitHub** - [IssueTracker](https://github.com/CodingAir/WarpSystem-IssueTracker/issues)​  
