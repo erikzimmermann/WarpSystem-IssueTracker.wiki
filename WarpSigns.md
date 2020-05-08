@@ -7,9 +7,9 @@ WarpSigns are the smaller feature of [Portals](https://github.com/CodingAir/Warp
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **Create:** Place a sign and type "[warps]" in the first line and hit save.
-Modify - **Edit:** Go into creative mode, hold a sign and right click the specific WarpSign
-Use - Use WarpSigns in general
+_Modify_ - **Create:** Place a sign and type "[warps]" in the first line and hit save.
+_Modify_ - **Edit:** Go into creative mode, hold a sign and right click the specific WarpSign
+_Use_ - Use WarpSigns in general
 
 # Preview
 ![WarpSigns - Preview](https://i.imgur.com/Bq7O8qa.gif)
