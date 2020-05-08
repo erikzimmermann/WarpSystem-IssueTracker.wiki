@@ -11,5 +11,5 @@ Each broadcast message supports placerholder.
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/setspawn [edit]:** Set and edit a spawn   
-Use - **/spawn:** Use a spawn in general
+_Modify_ - **/setspawn [edit]:** Set and edit a spawn   
+_Use_ - **/spawn:** Use a spawn in general
