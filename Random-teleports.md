@@ -5,5 +5,5 @@ Features like rtp with BungeeCord support and multiple world rtps are still in d
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/randomtp <blocks>:** Add, edit and remove interactable rtp blocks  
-Use - **/randomtp <buy, go, info>:** Use rtp in general
+_Modify_ - **/randomtp <blocks>:** Add, edit and remove interactable rtp blocks  
+_Use_ - **/randomtp <buy, go, info>:** Use rtp in general
