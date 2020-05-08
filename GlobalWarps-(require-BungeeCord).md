@@ -7,8 +7,8 @@ GlobalWarps work a little bit different as [SimpleWarps](https://github.com/Codi
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-Modify - **/gwarps create:** Create new GlobalWarps on your position  
-Modify - **/gwarps delte:** Delete existing GlobalWarps  
-Modify - **/gwarps list:** List all GlobalWarps  
+_Modify_ - **/gwarps create:** Create new GlobalWarps on your position  
+_Modify_ - **/gwarps delte:** Delete existing GlobalWarps  
+_Modify_ - **/gwarps list:** List all GlobalWarps  
   
-Use - **/gwarp:** Warp to a specific GlobalWarps
+_Use_ - **/gwarp:** Warp to a specific GlobalWarps
