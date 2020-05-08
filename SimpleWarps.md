@@ -15,4 +15,7 @@ Modify - **/editwarp:** Edit permission or costs of a SimpleWarp
 Use - **/warp:** Warp to a specific SimpleWarp
 
 # Standard permissions
-  * Standard permission: `WarpSystem.Warps.<warp name>` (disabled by default, can be enabled in Config.yml)
+###### Names containing spaces (" ") will be modified with underlines ("_"). So the permission of the warp "test test" will be "Test_test".
+  * **Standard creation permission**: `WarpSystem.SimpleWarp.<warp>` (**disabled by default** > Config.yml > `SimpleWarps`)
+  * **Overwriting permissions**: `WarpSystem.SimpleWarp.<warp>` (**disabled by default** > Config.yml > `SimpleWarps`)  
+_If enabled, every SimpleWarp get the permission `WarpSystem.SimpleWarp.<warp>` regardless whether a warp already has a permission or not._ This permission is only temporarily and does not overwrite the old permission in storage. After disabling this permission, all old permission will be used.
