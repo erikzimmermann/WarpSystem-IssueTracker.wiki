@@ -1,3 +1,9 @@
+# Permission hint
+All **permissions are disabled** be _default_ if the plugin has to create a new Config.yml file. This means, that every _**use**_ permission will be nulled and every user can use them (**except:** _Tp, TpToggle, TpAll, TpaAll_).  
+Permissions can be **enabled** in the _Config.yml_.  
+
+Options like _max player warps_ will be configured in the _PlayerWarpConfig.yml_ then.
+
 # Syntax
 Every feature has its own _**use**_ and _**modify**_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
