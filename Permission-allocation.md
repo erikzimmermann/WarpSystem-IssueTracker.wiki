@@ -34,14 +34,14 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 **\* Needs additional permissions (see below)**  
 **\*\* Provides optional additional permissions (see below)**  
 ***
-## Additional needed permission
+## Additional needed permission (\*)
 * PlayerWarps
   * Max amount: `WarpSystem.PlayerWarps.n` (n is **any** natural number)
 * RandomTeleports
   * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
   * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
 ***
-## Optional permissions
+## Optional permissions (\*\*)
 * WarpGUI
   * Let you open the GUI for other players: `WarpSystem.WarpGUI.Other`
 * SimpleWarps [(Standard permissions)](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps#standard-permissions)
