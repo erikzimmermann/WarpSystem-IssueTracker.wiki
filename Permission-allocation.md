@@ -12,23 +12,23 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 ***
 # All features
 **Every entry** can be inserted in both permission types (e.g. `WarpSystem.Use.WarpGUI` and `WarpSystem.Modify.WarpGUI`):
-* [`WarpGUI`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)**
+* [`WarpGUI`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
 * `WarpSigns`
 * `Portals`
 * `Shortcuts`
 * `Spawn`
-* [`PlayerWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission)*
-* [`SimpleWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)**
-* [`GlobalWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)**
+* [`PlayerWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
+* [`SimpleWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
+* [`GlobalWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
 * `TeleportCommand` (_**Use**_ permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
   * `Tp` (will be used for **TpHere** access too)
   * `TpAll`
   * `TpToggle`
-  * [`Back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)**
+  * [`Back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
   * `Tpa`
   * `TpaHere`
   * `TpaToggle`
-* [`RandomTeleports`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission)*
+* [`RandomTeleports`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
 * `Notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
