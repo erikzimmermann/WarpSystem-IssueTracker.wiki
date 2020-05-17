@@ -26,9 +26,11 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * `TpToggle`
   * [`Back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
   * `Tpa`
+  * `TpAccept`
+  * `TpDeny`
   * `TpaHere`
   * `TpaToggle`
-* [`RandomTeleports`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
+* [`RandomTeleports`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
 * `Notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
@@ -50,3 +52,6 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * Teleport other: `WarpSystem.GlobalWarp.DirectTeleport`
 * Back
   * Recognize deaths: `WarpSystem.Use.TeleportCommand.Back.Deaths`
+* RandomTeleports
+  * Multiple world selection: `WarpSystem.RandomTeleporters.Selection`
+  * Select additional player: `WarpSystem.RandomTeleporters.Selection.Other`
