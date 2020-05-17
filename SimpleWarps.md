@@ -12,7 +12,7 @@ _Modify_ - **/setwarp:** Create or overwrite existing SimpleWarps
 _Modify_ - **/delwarp:** Delete existing SimpleWarps  
 _Modify_ - **/editwarp:** Edit permission or costs of a SimpleWarp  
   
-_Use_ - **/warp:** Warp to a specific SimpleWarp
+_Use_ - **/warp \<warp\> [player]:** Warp to a specific SimpleWarp
 
 # Standard permissions
 ###### Names containing spaces (" ") will be modified with underlines ("_"). So the permission of the warp "test test" will be "Test_test".
