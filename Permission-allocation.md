@@ -4,6 +4,10 @@ Permissions can be **enabled** in the _Config.yml_.
 
 Options like _max player warps_ will be configured in the _PlayerWarpConfig.yml_ then.
 
+# Bypass permissions
+* **Teleport costs**: `WarpSystem.ByPass.Teleport.Costs`  
+* **Teleport delay**: `WarpSystem.ByPass.Teleport.Delay`  
+
 # Syntax
 Every feature has its own _**use**_ and _**modify**_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
