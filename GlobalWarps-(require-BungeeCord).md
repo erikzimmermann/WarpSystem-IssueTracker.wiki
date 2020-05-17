@@ -11,4 +11,4 @@ _Modify_ - **/gwarps create:** Create new GlobalWarps on your position
 _Modify_ - **/gwarps delte:** Delete existing GlobalWarps  
 _Modify_ - **/gwarps list:** List all GlobalWarps  
   
-_Use_ - **/gwarp <warp> [player]:** Warp to a specific GlobalWarps
+_Use_ - **/gwarp \<warp\> [player]:** Warp to a specific GlobalWarps
