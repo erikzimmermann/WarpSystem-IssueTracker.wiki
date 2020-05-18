@@ -43,7 +43,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 ## Additional needed permission (\*)
 * PlayerWarps
   * Max amount: `WarpSystem.PlayerWarps.n` (n is **any** natural number)
-* RandomTeleports
+* RandomTeleporters
   * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
   * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
 ***
