@@ -34,7 +34,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * `TpDeny`
   * `TpaHere`
   * `TpaToggle`
-* [`RandomTeleports`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
+* [`RandomTeleporters`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
 * `Notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
