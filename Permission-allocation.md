@@ -5,57 +5,58 @@ Permissions can be **enabled** in the _Config.yml_.
 Options like _max player warps_ will be configured in the _PlayerWarpConfig.yml_ then.
 
 # Bypass permissions
-* **Teleport costs**: `WarpSystem.ByPass.Teleport.Costs`  
-* **Teleport delay**: `WarpSystem.ByPass.Teleport.Delay`  
+* **Teleport costs**: `warpsystem.bypass.teleport.costs`  
+* **Teleport delay**: `warpsystem.bypass.teleport.delay`  
 
 # Syntax
 Every feature has its own _**use**_ and _**modify**_ permission to provide **100% customization**. All permissions are choosen in the same syntax.
 
-* _**Use**_ permission: `WarpSystem.Use.<feature>`
-* _**Modify**_ permission: `WarpSystem.Modify.<feature>`
+* _**Use**_ permission: `warpsystem.use.<feature>`
+* _**Modify**_ permission: `warpsystem.modify.<feature>`
 ***
 # All features
-**Every entry** can be inserted in both permission types (e.g. `WarpSystem.Use.WarpGUI` and `WarpSystem.Modify.WarpGUI`):
-* [`WarpGUI`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* `WarpSigns`
-* `Portals`
-* `Shortcuts`
-* `Spawn`
-* [`PlayerWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
-* [`SimpleWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* [`GlobalWarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* `TeleportCommand` (_**Use**_ permission only; e.g. `WarpSystem.Use.TeleportCommand.<SubCommand>`)
-  * `Tp` (will be used for **TpHere** access too)
-  * `TpAll`
-  * `TpToggle`
-  * [`Back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-  * `Tpa`
-  * `TpAccept`
-  * `TpDeny`
-  * `TpaHere`
-  * `TpaToggle`
-* [`RandomTeleporters`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
-* `Notify` (Update notifier)
+**Every entry** can be inserted in both permission types (e.g. `warpsystem.use.warpgui` and `warpsystem.modify.warpgui`):
+* [`warpgui`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
+* `warpsigns`
+* `portals`
+* `shortcuts`
+* `spawn`
+* [`playerwarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
+* [`simplewarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
+* [`globalwarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
+* `teleportcommand` (_**Use**_ permission only; e.g. `warpsystem.use.teleportcommand.<command>`)
+  * `tp` (will be used for **TpHere** access too)
+  * `tpall`
+  * `tptoggle`
+  * [`back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
+  * `tpaall`
+  * `tpa`
+  * `tpahere`
+  * `tpaccept`
+  * `tpdeny`
+  * `tpatoggle`
+* [`randomteleporters`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
+* `notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
 **\*\* Provides optional additional permissions (see below)**  
 ***
 ## Additional needed permission (\*)
 * PlayerWarps
-  * Max amount: `WarpSystem.PlayerWarps.n` (n is **any** natural number)
+  * Max amount: `warpsystem.playerwarps.n` (n is **any** natural number)
 * RandomTeleporters
-  * Free teleports: `WarpSystem.RandomTeleporters.Free.n` (n is **any** natural number)
-  * Max teleports: `WarpSystem.RandomTeleporters.Max.n` (n is **any** natural number)
+  * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number)
+  * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number)
 ***
 ## Optional permissions (\*\*)
 * WarpGUI
-  * Let you open the GUI for other players: `WarpSystem.WarpGUI.Other`
+  * Let you open the GUI for other players: `warpsystem.warpgui.other`
 * SimpleWarps [(Standard permissions)](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps#standard-permissions)
-  * Teleport other: `WarpSystem.SimpleWarp.DirectTeleport`
+  * Teleport other: `warpsystem.simplewarp.directteleport`
 * GlobalWarps
-  * Teleport other: `WarpSystem.GlobalWarp.DirectTeleport`
+  * Teleport other: `warpsystem.globalwarp.directteleport`
 * Back
-  * Recognize deaths: `WarpSystem.Use.TeleportCommand.Back.Deaths`
+  * Recognize deaths: `warpsystem.use.teleportcommand.back.deaths`
 * RandomTeleports
-  * Multiple world selection: `WarpSystem.RandomTeleporters.Selection`
-  * Select additional player: `WarpSystem.RandomTeleporters.Selection.Other`
+  * Multiple world selection: `warpsystem.randomteleporters.selection`
+  * Select additional player: `warpsystem.randomteleporters.selection.other`
