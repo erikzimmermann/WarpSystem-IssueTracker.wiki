@@ -22,40 +22,38 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * _**Modify**_ permission: `warpsystem.modify.<feature>`
 ***
 # All features
-**Every entry** can be inserted in both permission types (e.g. `warpsystem.use.warpgui` and `warpsystem.modify.warpgui`):
-* [`warpgui`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* `warpsigns`
-* `portals`
-* `shortcuts`
-* `spawn`
-* [`playerwarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)*
-* [`simplewarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* [`globalwarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-* `teleportcommand` (_**Use**_ permission only; e.g. `warpsystem.use.teleportcommand.<command>`)
-  * `tp` (will be used for **TpHere** access too)
-  * `tpall`
-  * `tptoggle`
-  * [`back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
-  * `tpaall`
-  * `tpa`
-  * `tpahere`
-  * `tpaccept`
-  * `tpdeny`
-  * `tpatoggle`
-* [`randomteleporters`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
-* `notify` (Update notifier)
-
-**\* Needs additional permissions (see below)**  
-**\*\* Provides optional additional permissions (see below)**  
-***
-## Additional needed permission (\*)
+| Feature               | Use                                      | Modify                              | Contains additional permissions? |
+|-----------------------|------------------------------------------|-------------------------------------|----------------------------------|
+| **WarpGUI**           | warpsystem.use.warpgui                   | warpsystem.modify.warpgui           | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)                              |
+| **WarpSigns**         | warpsystem.use.warpsigns                 | warpsystem.modify.warpsigns         |                                  |
+| **Portals**           | warpsystem.use.portals                   | warpsystem.modify.portals           |                                  |
+| **Spawn**             | warpsystem.use.spawn                     | warpsystem.modify.spawn             |                                  |
+| **PlayerWarps**       | warpsystem.use.playerwarps               | warpsystem.modify.playerwarps       | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission)                                  |
+| **RandomTeleporters** | warpsystem.use.randomteleporters         | warpsystem.modify.randomteleporters | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission)                              |
+|                       |                                          |                                     |                                  |
+| **SimpleWarps**       | warpsystem.use.simplewarps               | warpsystem.modify.simplewarps       | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)                              |
+| **GlobalWarps**       | warpsystem.use.globalwarps               | warpsystem.modify.globalwarps       | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)                              |
+|                       |                                          |                                     |                                  |
+| **Tp, TpHere**        | warpsystem.use.teleportcommand.tp        |                                     |                                  |
+| **TpAll**             | warpsystem.use.teleportcommand.tpall     |                                     |                                  |
+| **TpToggle**          | warpsystem.use.teleportcommand.tptoggle  |                                     |                                  |
+| **Back**              | warpsystem.use.teleportcommand.back      |                                     | [Yes](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions)                              |
+| **TpaAll**            | warpsystem.use.teleportcommand.tpaall    |                                     |                                  |
+| **Tpa**               | warpsystem.use.teleportcommand.tpa       |                                     |                                  |
+| **TpaHere**           | warpsystem.use.teleportcommand.tpahere   |                                     |                                  |
+| **TpAccept**          | warpsystem.use.teleportcommand.tpaccept  |                                     |                                  |
+| **TpDeny**            | warpsystem.use.teleportcommand.tpdeny    |                                     |                                  |
+| **TpaToggle**         | warpsystem.use.teleportcommand.tpatoggle |                                     |                                  |
+|                       |                                          |                                     |                                  |
+| **Update notifier**   | warpsystem.notifier                      |                                     |                                  |
+## Additional needed permission
 * PlayerWarps
   * Max amount: `warpsystem.playerwarps.n` (n is **any** natural number)
 * RandomTeleporters
   * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number)
   * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number)
 ***
-## Optional permissions (\*\*)
+## Optional permissions
 * WarpGUI
   * Let you open the GUI for other players: `warpsystem.warpgui.other`
 * SimpleWarps [(Standard permissions)](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps#standard-permissions)
