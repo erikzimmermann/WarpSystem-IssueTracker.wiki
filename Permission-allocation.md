@@ -1,9 +1,10 @@
 # Setup issues?
-Please check following list before contacting me:
 * Did you add all permissions on your **spigot** (fork) **server**?
 * Are all permissions **added correctly** (spelling mistakes, context mistakes, group mistakes)?
 * Use only **lower case** permissions. Some systems cannot handle upper case permissions.
 * Did you add all needed [`additional permissions`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)?
+
+Try my [example list](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#example-user-permissions-copy-paste) if you still get issues for setting up your user permissions
 
 # Permission hint
 All **permissions are disabled** be _default_ if the plugin has to create a new Config.yml file. This means, that every _**use**_ permission will be nulled and every user can use them (**except:** _Tp, TpToggle, TpAll, TpaAll_).  
@@ -47,14 +48,12 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 
 **\* Needs additional permissions (see below)**  
 **\*\* Provides optional additional permissions (see below)**  
-***
 ## Additional needed permission (\*)
 * PlayerWarps
   * Max amount: `warpsystem.playerwarps.n` (n is **any** natural number)
 * RandomTeleporters
   * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number)
   * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number)
-***
 ## Optional permissions (\*\*)
 * WarpGUI
   * Let you open the GUI for other players: `warpsystem.warpgui.other`
@@ -67,3 +66,20 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * RandomTeleports
   * Multiple world selection: `warpsystem.randomteleporters.selection`
   * Select additional player: `warpsystem.randomteleporters.selection.other`
+## Example user permissions (copy-paste)
+* warpsystem.use.warpgui
+* warpsystem.use.warpsigns
+* warpsystem.use.portals
+* warpsystem.use.spawn
+* warpsystem.use.playerwarps
+* warpsystem.playerwarps.3
+* warpsystem.use.randomteleporters
+* warpsystem.randomteleporters.free.0
+* warpsystem.randomteleporters.max.5
+* warpsystem.use.teleportcommand.back
+* warpsystem.use.teleportcommand.back.deaths
+* warpsystem.use.teleportcommand.tpa
+* warpsystem.use.teleportcommand.tpahere
+* warpsystem.use.teleportcommand.tpaccept
+* warpsystem.use.teleportcommand.tpdeny
+* warpsystem.use.teleportcommand.tpatoggle
