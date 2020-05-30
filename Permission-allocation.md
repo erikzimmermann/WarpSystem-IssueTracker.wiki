@@ -1,3 +1,10 @@
+# Setup issues?
+Please check following list before contacting me:
+* Did you add all permissions on your **spigot** (fork) **server**?
+* Are all permissions **added correctly** (spelling mistakes, context mistakes, group mistakes)?
+* Use only **lower case** permissions. Some systems cannot handle upper case permissions.
+* Did you add all needed [`additional permissions`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)?
+
 # Permission hint
 All **permissions are disabled** be _default_ if the plugin has to create a new Config.yml file. This means, that every _**use**_ permission will be nulled and every user can use them (**except:** _Tp, TpToggle, TpAll, TpaAll_).  
 Permissions can be **enabled** in the _Config.yml_.  
