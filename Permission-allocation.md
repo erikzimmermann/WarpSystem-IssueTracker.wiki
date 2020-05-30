@@ -21,7 +21,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 
 * _**Use**_ permission: `warpsystem.use.<feature>`
 * _**Modify**_ permission: `warpsystem.modify.<feature>`
-***
+* _**Additional**_ permission: `warpsystem.<feature>.<additional tag>`
 # All features
 **Every entry** can be inserted in both permission types (e.g. `warpsystem.use.warpgui` and `warpsystem.modify.warpgui`):
 * [`warpgui`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
