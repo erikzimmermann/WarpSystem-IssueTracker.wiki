@@ -7,7 +7,7 @@ Portals are the best way to design your spawns, temples and dungeons! Also you c
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-_Modify_ - **/portals:** Edit the entire WarpGUI  
+_Modify_ - **/portals:** Create, delete and edit all portals  
 _Use_ - Use portals in general
 
 # Preview
