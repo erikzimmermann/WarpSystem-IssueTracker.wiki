@@ -1,0 +1,45 @@
+All premium functions on a server with the free version are tagged with PREMIUM.
+
+|        Category       |             Function            | Free | Premium |
+|:---------------------:|:-------------------------------:|:----:|:-------:|
+|      **General**      |       Server placeholders       |   ✓  |    ✓    |
+|                       |         Console commands        |      |    ✓    |
+|                       |             Cooldown            |      |    ✓    |
+|                       |        Server destination       |      |    ✓    |
+|    **SimpleWarps**    |         Unlimited warps         |   ✓  |    ✓    |
+|                       |          InGUI creation         |      |    ✓    |
+|                       |          Random offset          |      |    ✓    |
+|      **WarpGUI**      |         Default features        |   ✓  |    ✓    |
+|                       |          Fast deleting          |      |    ✓    |
+|                       |        Fast item changing       |      |    ✓    |
+|                       |           Icon copying          |      |    ✓    |
+|                       |         Message function        |      |    ✓    |
+|      **Portals**      |        Fast editing tool        |   ✓  |    ✓    |
+|                       |      PlaceholderAPI support     |   ✓  |    ✓    |
+|                       |       Particle animations       |   ✓  |    ✓    |
+|                       |      Multiple portal types      |      |    ✓    |
+|                       | Custom portal type (e.g. grass) |      |    ✓    |
+|                       |           Permissions           |      |    ✓    |
+|                       |              Costs              |      |    ✓    |
+| **Teleport Commands** |          On one server          |   ✓  |    ✓    |
+|                       |      Across spigot servers      |      |    ✓    |
+|     **Random TP**     |         Default features        |   ✓  |    ✓    |
+|                       |          World options          |   ✓  |    ✓    |
+|                       |         Block blacklist         |   ✓  |    ✓    |
+|                       |       WorldBorder support       |      |    ✓    |
+|                       |      Across spigot servers      |      |    ✓    |
+|    **PlayerWarps**    |           Public warps          |   ✓  |    ✓    |
+|                       |         Trusted members         |   ✓  |    ✓    |
+|                       |         Unlimited warps         |      |    ✓    |
+|                       |        BungeeCord support       |      |    ✓    |
+|                       |         Without economy         |      |    ✓    |
+|                       |         Permanent warps         |      |    ✓    |
+|                       |           Custom items          |      |    ✓    |
+|                       |      Custom teleport costs      |      |    ✓    |
+|       **Spawn**       |         Default features        |   ✓  |    ✓    |
+|                       |       first-join broadcast      |   ✓  |    ✓    |
+|                       |       first-join fireworks      |   ✓  |    ✓    |
+|                       |      Across spigot servers      |   ✓  |    ✓    |
+|     **Shortcuts**     |         Custom commands         |   ✓  |    ✓    |
+|                       |           Permissions           |      |    ✓    |
+|                       |              Costs              |      |    ✓    |
