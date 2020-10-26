@@ -2,6 +2,7 @@
 * [Installation](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Installation)
 * [Permission allocation](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)
 * [Setup Assistant](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Setup-Assistant)
+* [Premium vs. Free](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Premium-vs.-Free)
 ***
 ## Usage
 * Destination types
