@@ -3,7 +3,7 @@ All premium functions on a server with the free version are tagged with PREMIUM.
 |        Category       |             Function            | Free | Premium |
 |:---------------------:|:-------------------------------:|:----:|:-------:|
 |      **General**      |       Server placeholders       |   ✓  |    ✓    |
-|                       |         Console commands        |      |    ✓    |
+|                       |Custom commands executed by console|      |    ✓    |
 |                       |             Cooldown            |      |    ✓    |
 |                       |        Server destination       |      |    ✓    |
 |    **SimpleWarps**    |         Unlimited warps         |   ✓  |    ✓    |
