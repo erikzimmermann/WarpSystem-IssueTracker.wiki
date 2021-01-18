@@ -3,6 +3,7 @@
 * [Permission allocation](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)
 * [Setup Assistant](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Setup-Assistant)
 * [Premium vs. Free](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Premium-vs.-Free)
+* [Placeholders](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Placeholders)
 ***
 ## Usage
 * Destination types
@@ -19,4 +20,3 @@
   * [Teleport commands](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/TeleportCommands)
   * [Spawn](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Spawn)
   * [Random teleports](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Random-teleports)
-  * [Placeholders](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Placeholders)
