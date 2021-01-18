@@ -19,3 +19,4 @@
   * [Teleport commands](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/TeleportCommands)
   * [Spawn](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Spawn)
   * [Random teleports](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Random-teleports)
+  * [Placeholders](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Placeholders)
