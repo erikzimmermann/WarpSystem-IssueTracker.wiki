@@ -6,7 +6,7 @@ Using the [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Ser
 * `.m.` - Message of the day
 * `.s.` - Status: Whether the server is online or offline, defined in Config.yml
 ***
-# Placeholder by PlaceholderAPI
+# Placeholder by [PlaceholderAPI](https://www.spigotmc.org/resources/placeholderapi.6245/)
 
 * `%warpsystem_s_<server>_p%` - Current amount of players
 * `%warpsystem_s_<server>_mp%` - Max amount of players
