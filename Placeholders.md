@@ -7,4 +7,9 @@ Using the [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Ser
 * `.s.` - Status: Whether the server is online or offline, defined in Config.yml
 ***
 # Placeholder by PlaceholderAPI
-Coming soon...
+
+* `%warpsystem_s_<server>_p%` - Current amount of players
+* `%warpsystem_s_<server>_mp%` - Max amount of players
+* `%warpsystem_s_<server>_ci%` - Count info, defined in Config.yml
+* `%warpsystem_s_<server>_m%` - Message of the day
+* `%warpsystem_s_<server>_s%` - Status: Whether the server is online or offline, defined in Config.yml
