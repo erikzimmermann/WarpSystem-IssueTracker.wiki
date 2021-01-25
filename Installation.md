@@ -10,5 +10,9 @@
 # Redis
 If you run a network with multiple proxies you will need a Redis server to connect your proxies for information exchange. The WarpSystem also benefits from it. You will be able to teleport players and your players will be able to use all /tpa commands across all proxies that are connected to your Redis server. 
 
-1. Setup [Trevor](https://github.com/schematico/trevor) or [RedisBungee](https://github.com/minecrafter/RedisBungee) with your Redis server
-2. Done
+1. Install [Trevor](https://github.com/schematico/trevor) or [RedisBungee](https://github.com/minecrafter/RedisBungee) on your proxy
+2. Configure it for your Redis server
+3. Done
+
+**[Trevor](https://github.com/schematico/trevor)**: BungeeCord + Velocity  
+**[RedisBungee](https://github.com/minecrafter/RedisBungee)**: BungeeCord
