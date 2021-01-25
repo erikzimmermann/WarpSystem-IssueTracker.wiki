@@ -8,8 +8,8 @@
 ## Usage
 * Destination types
   * [SimpleWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps)
-  * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-BungeeCord))
-  * [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Server-(require-BungeeCord))
+  * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-proxy))
+  * [Server](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Server-(require-proxy))
 * Linkable features
   * [WarpGUI](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpGUI)
   * [Portals](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Portals)
