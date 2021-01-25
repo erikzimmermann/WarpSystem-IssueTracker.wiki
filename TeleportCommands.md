@@ -4,7 +4,9 @@ As a standard of a warp and teleport plugin, this plugin provides different tele
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-_Use_ - **/Tp:** Teleport you or other players to you, other players or coordinates  
+_Use_ - **/Tp:** Teleport you or other players to you, other players, coordinates, worlds or even other servers  
+_Syntax_ - */tp \[player] \[\<player> \| \[\<x> \<y> \<z>\] \[\<yaw> \<pitch>\] \[\<server> \[world] \| \<world>]*)  
+  
 _Use_ - **/TpHere:** Teleport other players to you  
 _Use_ - **/TpAll:** Teleport all players to you  
 _Use_ - **/TpToggle:** Disable/Enable incoming teleports  
