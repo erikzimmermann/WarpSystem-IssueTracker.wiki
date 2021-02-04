@@ -67,6 +67,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * Recognize deaths: `warpsystem.use.teleportcommand.back.deaths`
   * Teleport other: `warpsystem.use.teleportcommand.back.other`
 * RandomTeleports
+  * Go command: `warpsystem.use.randomteleporters.go`
   * Multiple world selection: `warpsystem.randomteleporters.selection`
   * Select additional player: `warpsystem.randomteleporters.selection.other`
 ## Example user permissions (copy-paste)
