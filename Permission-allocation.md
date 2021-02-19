@@ -15,6 +15,7 @@ Options like _max player warps_ will be configured in the _PlayerWarpConfig.yml_
 # Bypass permissions
 * **Teleport costs**: `warpsystem.bypass.teleport.costs`  
 * **Teleport delay**: `warpsystem.bypass.teleport.delay`  
+* **Bypass max player amount**: `warpsystem.bypass.teleport.maxplayers`  
 * **Cooldown**: `warpsystem.bypass.cooldown`  
 
 # Syntax
