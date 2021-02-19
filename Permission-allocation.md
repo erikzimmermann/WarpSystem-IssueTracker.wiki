@@ -1,4 +1,5 @@
 # Setup issues?
+* Did you enable permissions in the config? ([See this](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#permission-hint))
 * Did you add all permissions on your **spigot** (fork) **server**?
 * Are all permissions **added correctly** (spelling mistakes, context mistakes, group mistakes)?
 * Use only **lower case** permissions. Some systems cannot handle upper case permissions.
