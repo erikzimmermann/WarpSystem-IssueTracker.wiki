@@ -35,7 +35,9 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * [`simplewarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
 * [`globalwarps`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
 * `teleportcommand` (_**Use**_ permission only; e.g. `warpsystem.use.teleportcommand.<command>`)
-  * `tp` (will be used for **TpHere** access too)
+  * `tp` (allows **TpHere** too)
+  * `tpto`
+  * `tphere`
   * `tpall`
   * `tptoggle`
   * [`back`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#optional-permissions-)**
