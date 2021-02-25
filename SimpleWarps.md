@@ -15,7 +15,7 @@ _Modify_ - **/editwarp:** Edit permission or costs of a SimpleWarp
 _Use_ - **/warp \<warp\> [player]:** Warp to a specific SimpleWarp
 
 # Standard permissions
-###### Names containing spaces (" ") will be modified with underlines ("_"). So the permission of the warp "test test" will be "Test_test".
+###### Names containing spaces (" ") will be modified with underlines ("_"). So the permission of the warp "test test" will be "test_test".
   * **Standard creation permission**: `warpsystem.simplewarp.<warp>` (**disabled by default** > Config.yml > `SimpleWarps`)
   * **Overwriting permissions**: `warpsystem.simplewarp.<warp>` (**disabled by default** > Config.yml > `SimpleWarps`)  
 _If enabled, every SimpleWarp get the permission `warpsystem.simplewarp.<warp>` regardless whether a warp already has a permission or not. This permission is only temporarily and does not overwrite the old permission in storage. After disabling this permission, all old permission will be used._
