@@ -6,4 +6,4 @@ If you **have not** found anything helpful, then please let me know:
 * **Spigot-Forum** - [Discussion](https://www.spigotmc.org/threads/warps-portals-and-warpsigns-warp-system-only-gui.182037/page-9999)​  
 * **GitHub** - [IssueTracker](https://github.com/CodingAir/WarpSystem-IssueTracker/issues)​  
 * **Discord** - [Support](https://discord.gg/4eVAhKz)  
-* **Discord** via DM - Send me a friend request (CodingAir#0001)  
+* **Discord** via DM - Send me a friend request (CodingAir#0640)  
