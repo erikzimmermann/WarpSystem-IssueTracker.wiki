@@ -13,6 +13,7 @@
 * Linkable features
   * [WarpGUI](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpGUI)
   * [Portals](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Portals)
+    * [Random Portals](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Random-Portals)
   * [WarpSigns](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/WarpSigns)
   * [Shortcuts](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Shortcuts)
 * Additional features
