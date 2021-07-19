@@ -11,4 +11,7 @@ _Modify_ - **/warps (editmode):** Edit the entire WarpGUI
 _Use_ - **/warps:** Open up and use the WarpGUI
 
 # Preview
+### Editing
 ![WarpGUI - Preview](https://i.imgur.com/TXuZ9v1.gif)
+### Usage
+![WarpGUI with loads of Warps and Sites](https://i.imgur.com/1zgnLsF.gif)
