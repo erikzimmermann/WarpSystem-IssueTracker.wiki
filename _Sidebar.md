@@ -6,6 +6,7 @@
 * [Placeholders](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Placeholders)
 ***
 ## Usage
+* [API](https://github.com/CodingAir/WarpSystem-API)
 * Destination types
   * [SimpleWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/SimpleWarps)
   * [GlobalWarps](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/GlobalWarps-(require-proxy))
