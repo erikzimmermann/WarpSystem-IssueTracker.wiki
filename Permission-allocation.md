@@ -58,8 +58,8 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * PlayerWarps
   * Max amount: `warpsystem.playerwarps.n` (n is **any** natural number)
 * RandomTeleporters
-  * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number)
-  * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number)
+  * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number; use `*` for infinite teleports)
+  * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number; use `*` for infinite teleports)
 ## Optional permissions (\*\*)
 * WarpGUI
   * Let you open the GUI for other players: `warpsystem.warpgui.other`
