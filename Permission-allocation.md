@@ -8,8 +8,8 @@
 Try my [example list](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#example-user-permissions-copy-paste) if you still get issues for setting up your user permissions
 
 # Permission hint
-All **permissions are disabled** be _default_ if the plugin has to create a new Config.yml file. This means, that every _**use**_ permission will be nulled and every user can use them (**except:** _Tp, TpToggle, TpAll, TpaAll_).  
-Permissions can be **enabled** in the _Config.yml_.  
+All **permissions are enabled** be _default_ if the plugin has to create a new Config.yml file. This means, that every _**use**_ permission will be activated and users without them cannot use them.  
+Permissions can be **disabled** in the _Config.yml_.  
 
 Options like _max player warps_ will be configured in the _PlayerWarpConfig.yml_ then.
 
