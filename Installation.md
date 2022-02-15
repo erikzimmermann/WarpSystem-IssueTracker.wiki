@@ -16,3 +16,6 @@ If you run a network with multiple proxies you will need a Redis server to conne
 
 **[Trevor](https://github.com/schematico/trevor)**: BungeeCord + Velocity  
 **[RedisBungee](https://github.com/minecrafter/RedisBungee)**: BungeeCord
+
+# Geyser & Floodgate
+BungeeCord and Velocity seem to be unable to ping servers that use Geyser and Floodgate. Therefore, servers appear to be offline. If you encounter this issue, please go into the Config.yml file of WarpSystem on your BungeeCord/Velocity server and disable the option `IgnorePingErrors`.
