@@ -15,3 +15,19 @@ _Optional_ - **/randomtp go** [s1; s1@w1] **[player]**: Apply a world list for t
 You have to use permissions to set a max amount of teleports. As stated »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)« you need `warpsystem.randomteleporters.max.n` where you replace `n` with a natural number. The same for free teleports with `warpsystem.randomteleporters.free.n`.  
 
 However, if you want **unlimited teleports** you can simply replace `n` with `-1`.
+
+# Location Pre-Loading
+Random teleports take in most cases a few seconds to find a good position. By pre-loading random locations this search time can be increased significantly.
+
+Please note that the RTPConfig.yml must be re-created eventually. Also note that this feature only comes for the premium branch.
+
+Following settings were added:
+```yaml
+  PreLoading:
+    Enabled: true
+    # The number of seconds after the server start to wait before preloading random locations
+    Begin_After_Startup: 60
+    # - world_name: <number of preloaded random locations>
+    Worlds:
+      - world: 5
+```
