@@ -14,7 +14,7 @@ _Optional_ - **/randomtp go** [s1; s1@w1] **[player]**: Apply a world list for t
 # Configure max and free teleports
 You have to use permissions to set a max amount of teleports. As stated »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)« you need `warpsystem.randomteleporters.max.n` where you replace `n` with a natural number. The same for free teleports with `warpsystem.randomteleporters.free.n`.  
 
-However, if you want **unlimited teleports** you can simply replace `n` with `-1`.
+However, if you want **unlimited teleports** you can simply replace `n` with `*`.
 
 # Location Pre-Loading
 Random teleports take in most cases a few seconds to find a good position. By pre-loading random locations this search time can be increased significantly.
