@@ -24,7 +24,7 @@ All premium functions on a server with the free version are tagged with PREMIUM.
 |                   	| Custom portal type (e.g. grass)                             	|      	| ✓       	|
 |                   	| Permissions                                                 	|      	| ✓       	|
 |                   	| Costs                                                       	|      	| ✓       	|
-|                   	| Enhanced particle controll (e.g. Particle rotation)           |      	| ✓       	|
+|                   	| Enhanced particle control (e.g. Particle rotation)           |      	| ✓       	|
 | Teleport Commands 	| On one server                                               	| ✓    	| ✓       	|
 |                   	| Across spigot servers                                       	|      	| ✓       	|
 | Random TP         	| Default features                                            	| ✓    	| ✓       	|
