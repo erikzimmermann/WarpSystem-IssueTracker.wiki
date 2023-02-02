@@ -7,6 +7,8 @@ All premium functions on a server with the free version are tagged with PREMIUM.
 |                   	| Custom commands executed by console (all linkable features) 	|      	| ✓       	|
 |                   	| Cooldown                                                    	|      	| ✓       	|
 |                   	| Server destination                                          	|      	| ✓       	|
+|                   	| Velocity "Jump Pads" (Velocity Destination)                   |      	| ✓       	|
+|                   	| Invulnerability after teleport                                |      	| ✓       	|
 | SimpleWarps       	| Unlimited warps                                             	| ✓    	| ✓       	|
 |                   	| InGUI creation                                              	|      	| ✓       	|
 |                   	| Random offset                                               	|      	| ✓       	|
@@ -22,6 +24,7 @@ All premium functions on a server with the free version are tagged with PREMIUM.
 |                   	| Custom portal type (e.g. grass)                             	|      	| ✓       	|
 |                   	| Permissions                                                 	|      	| ✓       	|
 |                   	| Costs                                                       	|      	| ✓       	|
+|                   	| Enhanced particle controll (e.g. Particle rotation)           |      	| ✓       	|
 | Teleport Commands 	| On one server                                               	| ✓    	| ✓       	|
 |                   	| Across spigot servers                                       	|      	| ✓       	|
 | Random TP         	| Default features                                            	| ✓    	| ✓       	|
