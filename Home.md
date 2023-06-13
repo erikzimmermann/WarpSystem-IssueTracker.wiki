@@ -5,5 +5,5 @@ If you **have not** found anything helpful, then please let me know:
 * **Spigot-Forum** - [Start a conversation​](https://www.spigotmc.org/conversations/add?to=CodingAir&title=WarpSystem-Bug)  
 * **Spigot-Forum** - [Discussion](https://www.spigotmc.org/threads/warps-portals-and-warpsigns-warp-system-only-gui.182037/page-9999)​  
 * **GitHub** - [IssueTracker](https://github.com/CodingAir/WarpSystem-IssueTracker/issues)​  
-* **Discord** - [Support](https://discord.com/invite/DxKMcGjQbp)  
+* **Discord** - [Support](https://discord.gg/DxKMcGjQbp)  
 * **Discord** via DM - Send me a friend request (CodingAir#0640)  
