@@ -49,7 +49,7 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * `tpaccept`
   * `tpdeny`
   * `tpatoggle`
-* [`randomteleporters`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
+* [`randomteleport`](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)* **
 * `notify` (Update notifier)
 
 **\* Needs additional permissions (see below)**  
@@ -57,9 +57,9 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 ## Additional needed permission (\*)
 * PlayerWarps
   * Max amount: `warpsystem.playerwarps.n` (n is **any** natural number)
-* RandomTeleporters
-  * Free teleports: `warpsystem.randomteleporters.free.n` (n is **any** natural number; use `*` for infinite teleports)
-  * Max teleports: `warpsystem.randomteleporters.max.n` (n is **any** natural number; use `*` for infinite teleports)
+* RandomTeleport
+  * Free teleports: `warpsystem.randomteleport.free.n` (n is **any** natural number; use `*` for infinite teleports)
+  * Max teleports: `warpsystem.randomteleport.max.n` (n is **any** natural number; use `*` for infinite teleports)
 ## Optional permissions (\*\*)
 * WarpGUI
   * Let you open the GUI for other players: `warpsystem.warpgui.other`
@@ -71,9 +71,9 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
   * Recognize deaths: `warpsystem.use.teleportcommand.back.deaths`
   * Teleport other: `warpsystem.use.teleportcommand.back.other`
 * RandomTeleports
-  * Go command: `warpsystem.use.randomteleporters.go`
-  * Multiple world selection: `warpsystem.randomteleporters.selection`
-  * Select additional player: `warpsystem.randomteleporters.selection.other`
+  * Go command: `warpsystem.use.randomteleport.go`
+  * More specific go selection: `warpsystem.randomteleport.selection`
+  * Random teleport player: `warpsystem.randomteleport.selection.other`
 ## Example user permissions (copy-paste)
 * warpsystem.use.warpgui
 * warpsystem.use.warpsigns
@@ -81,9 +81,9 @@ Every feature has its own _**use**_ and _**modify**_ permission to provide **100
 * warpsystem.use.spawn
 * warpsystem.use.playerwarps
 * warpsystem.playerwarps.3
-* warpsystem.use.randomteleporters
-* warpsystem.randomteleporters.free.0
-* warpsystem.randomteleporters.max.5
+* warpsystem.use.randomteleport
+* warpsystem.randomteleport.free.0
+* warpsystem.randomteleport.max.5
 * warpsystem.use.teleportcommand.back
 * warpsystem.use.teleportcommand.back.deaths
 * warpsystem.use.teleportcommand.tpa
