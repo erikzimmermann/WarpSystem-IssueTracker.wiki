@@ -6,10 +6,10 @@ Further information about rtp on BungeeCord comming soon (Already available sinc
 # Command usage
 ###### Permissions can be found »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation)«.
   
-_Modify_ - **/randomtp <blocks>:** Add, edit and remove interactable rtp blocks  
+_Modify_ - **/randomtp \<blocks>:** Add, edit and remove interactable rtp blocks  
 _Use_ - **/randomtp <buy, go, info, teleport>:** Use rtp in general  
 _Optional_ - **/randomtp go** [category]: Apply a category for this rtp, e.g. worlds  
-_Optional_ - **/randomtp teleport <player> [category]:** Use rtp to teleport other people  
+_Optional_ - **/randomtp teleport** <player> [category]: Use rtp to teleport other people  
 
 # Configure max and free teleports
 You have to use permissions to set a max amount of teleports. As stated »[here](https://github.com/CodingAir/WarpSystem-IssueTracker/wiki/Permission-allocation#additional-needed-permission-)« you need `warpsystem.randomteleport.max.n` where you replace `n` with a natural number. The same for free teleports with `warpsystem.randomteleport.free.n`.  
